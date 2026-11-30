@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eine Sprache in Monaten statt Jahren lernen?</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Urbanist:wght@400;500;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Menú Hamburguesa -->
+    <button id="menu-btn" aria-label="Menü öffnen">☰</button>
+
+    <!-- Overlay del Menú -->
+    <div id="menu-overlay">
+        <h2 class="menu-title">Inhalt · Contenido</h2>
+        <div class="menu-list">
+            <a class="menu-link" onclick="goToSlide(0)"><span class="num">1</span> Titel</a>
+            <a class="menu-link" onclick="goToSlide(1)"><span class="num">2</span> Der Einstieg</a>
+            <a class="menu-link" onclick="goToSlide(2)"><span class="num">3</span> Leitfrage & These</a>
+            <a class="menu-link" onclick="goToSlide(3)"><span class="num">4</span> Was heißt Niveau B1?</a>
+            <a class="menu-link" onclick="goToSlide(4)"><span class="num">5</span> Stundenzahl (FSI)</a>
+            <a class="menu-link" onclick="goToSlide(5)"><span class="num">6</span> Studie: Kanada (400 Std.)</a>
+            <a class="menu-link" onclick="goToSlide(6)"><span class="num">7</span> Studie: Barcelona (110 Std.)</a>
+            <a class="menu-link" onclick="goToSlide(7)"><span class="num">8</span> Einwand: Spacing-Effekt</a>
+            <a class="menu-link" onclick="goToSlide(8)"><span class="num">9</span> Sprache als Fähigkeit</a>
+            <a class="menu-link" onclick="goToSlide(9)"><span class="num">10</span> Glossar (Deutsch–Español)</a>
+            <a class="menu-link" onclick="goToSlide(10)"><span class="num">11</span> Fazit</a>
+            <a class="menu-link" onclick="goToSlide(11)"><span class="num">12</span> Dank & Quellen</a>
+        </div>
+    </div>
+
+    <!-- S0: Portada -->
+    <div class="slide-container bg-udea" id="slide0">
+        <div class="title-layout" style="text-align: center;">
+            <p class="subtitle" style="font-size: 1.5rem; margin-bottom: 20px;">Deutsch II · Referat</p>
+            <h1>Eine Sprache in <span>Monaten</span> statt Jahren lernen?</h1>
+            <p class="subtitle" style="font-size: 1.9rem; margin-top: 15px;">Was die Forschung über intensives Fremdsprachenlernen bei Erwachsenen sagt</p>
+            <p style="margin-top: 40px; font-weight: bold; font-size: 1.5rem;">Juan José León Gil</p>
+            <p style="margin-top: 8px; font-size: 1.2rem;">Universidad de Antioquia</p>
+        </div>
+    </div>
+
+    <!-- S1: Experiencia personal / El problema de la distribución del tiempo -->
+    <div class="slide-container bg-parchment" id="slide1">
+        <h2 class="slide-title">Warum wir oft <span>falsch</span> lernen</h2>
+        <div class="content-area two-column">
+            <div>
+                <p>Oft liegt das Problem nicht an der deutschen Sprache, sondern daran, <b>wie wir unsere Zeit verteilen</b>.</p>
+                <ul class="bullet-list" style="margin-top: 20px;">
+                    <li>20 Minuten am Montag, dann vier Tage Pause (<i>„Drip-Feed“</i>).</li>
+                    <li>Erfahrung aus <b>Physik & Philosophie</b>: Komplexe Probleme brauchen volle Konzentration.</li>
+                    <li>Fragmentiertes Lernen kostet jedes Mal Energie für den Neustart.</li>
+                </ul>
+            </div>
+            <div style="text-align: center;">
+                <!-- PLACEHOLDER IMAGEN 1: Calendario fragmentado vs. bloques concentrados o reloj de arena / estudio enfocado -->
+                <img src="img/zeitverteilung.jpg" alt="Zeitverteilung beim Lernen" class="slide-img">
+            </div>
+        </div>
+    </div>
+
+    <!-- S2: Pregunta guía y Tesis -->
+    <div class="slide-container bg-forest" id="slide2">
+        <div class="section-title-layout">
+            <h2>Leitfrage & <span>These</span></h2>
+            <hr>
+            <div class="quote-layout" style="margin-top: 30px;">
+                <blockquote>Kann ein erwachsener Mensch eine Fremdsprache in wenigen Monaten statt in vielen Jahren solide lernen?</blockquote>
+            </div>
+            <p style="margin-top: 25px; text-align: center; font-size: 1.6rem;">
+                <b>Ja, unter klaren Bedingungen:</b> Intensiver Unterricht, häufige aktive Übung und regelmäßiger Kontakt führen in Monaten zu einem definierten Niveau wie <span>B1</span>.
+            </p>
+            <p style="margin-top: 15px; text-align: center; font-size: 1.3rem;">
+                Vier Faktoren bestimmen die genaue Dauer: <b>Person · Sprache · Stundenzahl · Ziel</b>.
+            </p>
+        </div>
+    </div>
+
+    <!-- S3: Definición operativa de B1 (Lightbown & Spada) -->
+    <div class="slide-container bg-mist" id="slide3">
+        <h2 class="slide-title">Was heißt <span>„eine Sprache beherrschen“</span>?</h2>
+        <div class="content-area">
+            <p><b>Patsy Lightbown & Nina Spada</b> definieren ein mittleres Niveau (ungefähr <span>B1</span>) ganz konkret und funktional:</p>
+            <div class="two-column" style="margin-top: 30px; gap: 35px;">
+                <div class="highlight-box">
+                    <h3>Sprechen & Interaktion</h3>
+                    <p>An Gesprächen im <b>Alltag</b> und im <b>Beruf</b> aktiv und verständlich teilnehmen.</p>
+                </div>
+                <div class="highlight-box">
+                    <h3>Lesen & Verstehen</h3>
+                    <p>Normale <b>Artikel</b> und erste <b>Fachtexte</b> selbstständig lesen.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- S4: Estimaciones de horas y ventaja adulta (Lightbown & Spada / FSI) -->
+    <div class="slide-container bg-slateblue" id="slide4">
+        <h2 class="slide-title">Wie viele <span>Stunden</span> braucht man?</h2>
+        <div class="content-area two-column">
+            <div>
+                <ul class="bullet-list">
+                    <li><b>~ 600 Stunden</b> im Intensivkurs für eine nahe Sprache (z. B. Spanisch → Englisch).</li>
+                    <li><b>Bis zu 2.200 Stunden</b> für eine sehr ferne Sprache (z. B. Arabisch oder Mandarin).</li>
+                    <li><b>Kritik an 2 Std./Woche</b> über viele Jahre: Zu wenig Kontakt, zu viel Vergessen.</li>
+                    <li><b>Vorteil Erwachsene:</b> Analytische Fähigkeiten und bewusste Lernstrategien.</li>
+                </ul>
+            </div>
+            <div style="text-align: center;">
+                <!-- PLACEHOLDER IMAGEN 2: Gráfico comparativo de horas (600h vs 2200h) o aprendizaje adulto -->
+                <img src="img/stunden_fsi.jpg" alt="Stundenvergleich beim Sprachenlernen" class="slide-img">
+            </div>
+        </div>
+    </div>
+
+    <!-- S5: Estudio 1 - Canadá (Collins & White) -->
+    <div class="slide-container bg-sand" id="slide5">
+        <h2 class="slide-title">Konzentrierte Zeit: <span>400 Stunden</span> in 5 Monaten</h2>
+        <div class="content-area two-column">
+            <div>
+                <p><b>Laura Collins & Joanna White (Kanada)</b> untersuchten Anfänger im Intensivprogramm:</p>
+                <ul class="bullet-list" style="margin-top: 20px;">
+                    <li><b>400 Stunden</b> Englisch konzentriert in nur <b>5 Monaten</b>.</li>
+                    <li><b>Ergebnis:</b> Schneller Sprung auf ein sicheres mittleres Niveau.</li>
+                    <li><b>Wichtige Grenze:</b> Studie mit Schülern – nicht einfach 1:1 auf alle Erwachsenen oder Sprachen übertragbar.</li>
+                </ul>
+            </div>
+            <div style="text-align: center;">
+                <!-- PLACEHOLDER IMAGEN 3: Aula participativa / inmersión intensiva -->
+                <img src="img/intensiv_kanada.jpg" alt="Intensivunterricht in Kanada" class="slide-img">
+            </div>
+        </div>
+    </div>
+
+    <!-- S6: Estudio 2 - Barcelona (Serrano & Muñoz) -->
+    <div class="slide-container bg-moss" id="slide6">
+        <h2 class="slide-title">Gleiche Stunden, <span>andere Wirkung</span> (Barcelona)</h2>
+        <div class="content-area">
+            <p><b>Raquel Serrano & Carmen Muñoz</b> verglichen Universitätsstudierende mit exakt <span>110 Stunden</span> Englisch:</p>
+            <div class="two-column" style="margin-top: 30px; gap: 35px;">
+                <div class="highlight-box">
+                    <h3>Extensiver Kurs (7 Monate)</h3>
+                    <p>110 Stunden verteilt über ein langes Semester → langsamerer Lernzuwachs.</p>
+                </div>
+                <div class="highlight-box">
+                    <h3>Intensivkurs (1 Monat)</h3>
+                    <p>110 Stunden kompakt in einem Monat → <b>deutlich größerer Fortschritt</b>, besonders auf mittlerem Niveau.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- S7: Objeción psicológica - Spacing Effect -->
+    <div class="slide-container bg-charcoal" id="slide7">
+        <div class="section-title-layout">
+            <h2>Einwand: Der <span>Spacing-Effekt</span></h2>
+            <hr>
+            <div class="quote-layout" style="margin-top: 30px;">
+                <blockquote>Aus der Psychologie: Isolierte Vokabeln behalten wir besser, wenn wir Pausen zwischen den Wiederholungen lassen.</blockquote>
+            </div>
+            <p style="margin-top: 25px; text-align: center; font-size: 1.5rem;">
+                Widerspricht das dem intensiven Lernen?
+            </p>
+        </div>
+    </div>
+
+    <!-- S8: Respuesta de Serrano (2012) -->
+    <div class="slide-container bg-sage" id="slide8">
+        <h2 class="slide-title">Sprache ist keine <span>Vokabelliste</span></h2>
+        <div class="content-area two-column">
+            <div>
+                <ul class="bullet-list">
+                    <li><b>Raquel Serrano:</b> Eine Sprache ist eine <b>komplexe Fähigkeit</b>, keine Liste einzelner Wörter.</li>
+                    <li><b>Automatisierung:</b> Liegen zu viele Tage zwischen den Deutschstunden, vergessen wir das Gelernte zu schnell.</li>
+                    <li><b>Realistische Warnung:</b> Ein Intensivkurs macht noch keine Muttersprachler – ohne spätere Übung geht viel verloren.</li>
+                </ul>
+            </div>
+            <div style="text-align: center;">
+                <!-- PLACEHOLDER IMAGEN 4: Red neuronal / engranajes conectados / automatización de habilidades -->
+                <img src="img/komplexe_faehigkeit.jpg" alt="Sprache als komplexe Fähigkeit" class="slide-img">
+            </div>
+        </div>
+    </div>
+
+    <!-- S9: Mini-glosario bilingüe para apoyar a Deutsch I -->
+    <div class="slide-container bg-plum" id="slide9">
+        <h2 class="slide-title">Schlüsselbegriffe <span>(Deutsch – Español)</span></h2>
+        <div class="content-area two-column" style="align-items: flex-start;">
+            <div style="flex: 1;">
+                <ul class="bullet-list">
+                    <li><b>die Fremdsprache</b> – lengua extranjera</li>
+                    <li><b>der Intensivkurs</b> – curso intensivo</li>
+                    <li><b>die Stundenzahl</b> – cantidad de horas</li>
+                    <li><b>das mittlere Niveau (B1)</b> – nivel intermedio (B1)</li>
+                </ul>
+            </div>
+            <div style="flex: 1;">
+                <ul class="bullet-list">
+                    <li><b>der Muttersprachler</b> – hablante nativo</li>
+                    <li><b>die Vokabelliste</b> – lista de vocabulario</li>
+                    <li><b>automatisieren</b> – automatizar</li>
+                    <li><b>dranbleiben</b> – mantenerse constante</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <!-- S10: Conclusión -->
+    <div class="slide-container bg-petrol" id="slide10">
+        <div class="section-title-layout">
+            <h2>Fazit: Zeit <span>bündeln</span> & dranbleiben</h2>
+            <hr>
+            <p style="margin-top: 25px; font-size: 1.55rem; text-align: center;">
+                Intensives Lernen in Monaten ist keine Magie. Aber wir brauchen keine zehn Jahre, um einen philosophischen Text auf Deutsch zu lesen oder ein Gespräch zu führen.
+            </p>
+            <p style="margin-top: 30px; font-weight: bold; font-size: 1.9rem; text-align: center;">
+                <span>Wenn wir unsere Zeit bündeln und danach dranbleiben, reichen Monate für ein starkes Fundament.</span>
+            </p>
+        </div>
+    </div>
+
+    <!-- S11: Cierre y Bibliografía -->
+    <div class="slide-container bg-udea" id="slide11">
+        <div class="section-title-layout" style="text-align: center;">
+            <h1>Vielen Dank für Ihre <span>Aufmerksamkeit!</span></h1>
+            <p style="margin-top: 15px; font-size: 1.6rem;"> </p>
+            <hr style="margin-top: 35px;">
+            <p style="margin-top: 20px; font-size: 1.15rem; opacity: 0.9;">
+                <b>Quellen:</b> Lightbown & Spada (2019/2020) · Collins & White (2011) · Serrano & Muñoz (2007) · Serrano (2011, 2012)
+            </p>
+        </div>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+</html>
